@@ -6,8 +6,6 @@
 
 ViolinPath is a free, offline-first violin learning companion designed for beginners who want structured instruction, acoustic practice tools, and an independent learning pathway—without needing a private teacher, subscription, account, or constant internet connection.
 
-> *This repository is a public product showcase. Application source code is maintained in private repositories under [ELoWorks](https://github.com/elo-works).*
-
 ---
 
 ## Platforms
