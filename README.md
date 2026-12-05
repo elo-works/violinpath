@@ -13,7 +13,7 @@ ViolinPath is a free, offline-first violin learning companion designed for begin
 ## Platforms
 
 - **Web App (Live):** Desktop-first responsive web app (PWA) built with React, TypeScript, Vite, VexFlow, and Web Audio — try it at [violinpath-web.ai.studio](https://violinpath-web.ai.studio/).
-- **Android App (Local Install / Preview):** Native offline-first app built with Kotlin, Jetpack Compose, and Material 3 (currently installed locally on physical Android devices for testing).
+- **Android App (APK Download):** Native offline-first app built with Kotlin, Jetpack Compose, and Material 3 — download [`ViolinPath.apk`](./ViolinPath.apk) (26.2 MB) to install directly on Android devices (enable *Install unknown apps* if prompted).
 
 ## Key Features
 
