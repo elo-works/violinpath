@@ -2,6 +2,8 @@
 
 **Making violin education accessible to everyone.**
 
+🔗 **Live Web App:** [https://violinpath-web.ai.studio/](https://violinpath-web.ai.studio/)
+
 ViolinPath is a free, offline-first violin learning companion designed for beginners who want structured instruction, acoustic practice tools, and an independent learning pathway—without needing a private teacher, subscription, account, or constant internet connection.
 
 > *This repository is a public product showcase. Application source code is maintained in private repositories under [ELoWorks](https://github.com/elo-works).*
@@ -10,8 +12,8 @@ ViolinPath is a free, offline-first violin learning companion designed for begin
 
 ## Platforms
 
-- **Android App:** Native offline-first app built with Kotlin, Jetpack Compose, and Material 3.
-- **Web App:** Desktop-first responsive web app (PWA) built with React, TypeScript, Vite, VexFlow, and Web Audio.
+- **Web App (Live):** Desktop-first responsive web app (PWA) built with React, TypeScript, Vite, VexFlow, and Web Audio — try it at [violinpath-web.ai.studio](https://violinpath-web.ai.studio/).
+- **Android App (Local Install / Preview):** Native offline-first app built with Kotlin, Jetpack Compose, and Material 3 (currently installed locally on physical Android devices for testing).
 
 ## Key Features
 
